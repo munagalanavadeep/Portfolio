@@ -1,0 +1,121 @@
+
+
+{% extends 'base.html' %}
+
+{% load static %}
+
+
+{% block content %}
+
+
+
+<!-- Projects Section -->
+
+
+
+
+
+<!-- PROJECTS -->
+<section class="projects-section py-5" id="projects">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="project-subtitle">MY RECENT WORK</p>
+            <h2>Featured Projects</h2>
+            <p>Some applications I have developed using Python and Django.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- MNR Travels -->
+            <div class="col-lg-6">
+                <div class="project-card">
+
+                    <img src="{% static 'images/mnr-travels.png' %}"
+                         class="project-image"
+                         alt="MNR Travels bus booking application">
+
+                    <div class="project-content">
+                        <span class="project-number">PROJECT 01</span>
+
+                        <h3>MNR Travels</h3>
+
+                        <p>
+                            A Django-based bus booking application
+                            that allows users to search trips, select
+                            seats, book tickets and manage bookings.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>SQLite</span>
+                            <span>Bootstrap 5</span>
+                        </div>
+
+                        <div class="project-actions mt-4">
+                            <a href="https://mnr-travels.onrender.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+                                Live Demo <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Online Food Delivery -->
+            <div class="col-lg-6">
+                <div class="project-card">
+
+                    <img src="{% static 'images/food-delivery.png' %}"
+                         class="project-image"
+                         alt="Online Food Delivery application">
+
+                    <div class="project-content">
+                        <span class="project-number">PROJECT 02</span>
+
+                        <h3>Online Food Delivery</h3>
+
+                        <p>
+                            A Django-based food ordering application
+                            where users can explore food items,
+                            add products to their cart and place orders.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>SQLite</span>
+                            <span>Bootstrap 5</span>
+                        </div>
+
+                        <div class="project-actions mt-4">
+                            <a href="https://online-food-delivery-9963.onrender.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+                                Live Demo <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                            <a href="https://github.com/munagalanavadeep/Online-food-delivery"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-outline-primary">
+                                GitHub <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+{% endblock %}
